@@ -142,7 +142,7 @@ These projects demonstrate my practical experience in developing machine learnin
 
 **Repository:** [ResearchMate AI](https://github.com/BalogunAyobamiEsther/ResearchMate-AI)
 
-**Live App** [ResearchMate AI_App](https://researchmate-ai.pages.dev/))
+**Live App** [ResearchMate AI_App](https://researchmate-ai.pages.dev/)
 
 
 ### Project Overview
