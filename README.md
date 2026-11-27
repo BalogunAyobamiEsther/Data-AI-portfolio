@@ -145,48 +145,64 @@ These projects demonstrate my practical experience in developing machine learnin
 **Live App** [ResearchMate AI_App](https://researchmate-ai.pages.dev/)
 
 
+
 ### Project Overview
 
-ResearchMate AI is an AI-powered academic research assistant designed to help students and researchers interact with academic documents, retrieve relevant information, and obtain evidence-based answers to research questions.
+ResearchMate AI is an AI-powered academic research assistant that enables students and researchers to interact with academic PDF documents, retrieve relevant information, and receive context-aware answers supported by source and page-level citations.
 
-The application is built around a Retrieval-Augmented Generation (RAG) architecture that processes uploaded academic PDF documents, retrieves relevant passages, and generates contextually grounded responses supported by source and page citations.
+The application uses a Retrieval-Augmented Generation (RAG) architecture to process uploaded research documents, generate embeddings, retrieve relevant document passages, and use Google Gemini to generate document-grounded responses.
 
-The goal is to make academic research more efficient by reducing the time spent manually searching through lengthy research documents.
+ResearchMate AI also supports user authentication, persistent research conversations, and separate user workspaces, allowing users to manage their research activities independently.
 
 ### Core Features
+
+- User registration, login, and authentication.
 - Academic PDF document upload and processing.
 - PDF text extraction and document preparation.
-- Document chunking for efficient retrieval.
-- Text embedding generation.
-- Semantic search and relevant passage retrieval.
-- Vector storage using ChromaDB.
-- AI-powered question answering using Google Gemini.
-- Context-aware response generation.
-- Source and page-level citation support.
-- Evidence inspection and citation validation.
-- PDF page navigation through cited references.
-- Backend API endpoints for document management and research interactions.
+- Document chunking and embedding generation.
+- Semantic retrieval of relevant document passages.
+- Multi-document research and question answering.
+- AI-powered responses using Google Gemini.
+- Context-aware, document-grounded response generation.
+- Source references and page-level citations.
+- Evidence inspection and citation navigation.
+- Persistent research conversations.
+- Document and conversation data persistence.
+- Separate research workspaces for different authenticated users.
+- Responsive web-based user interface.
 
 ### Technical Contributions
-- Designed and implemented the document ingestion pipeline.
-- Developed PDF processing and text extraction workflows.
-- Implemented document chunking and embedding generation.
-- Integrated vector storage and semantic retrieval.
-- Developed the RAG workflow connecting document retrieval to LLM response generation.
-- Worked on prompt construction and grounded response generation.
-- Implemented citation and evidence-handling functionality.
-- Developed backend services using FastAPI.
-- Integrated database functionality using SQLAlchemy.
-- Worked on frontend and backend integration.
-- Deployed the backend application using Render.
+
+- Designed and implemented the document ingestion and processing pipeline.
+- Developed PDF text extraction and document chunking workflows.
+- Integrated embedding generation and semantic retrieval.
+- Implemented the Retrieval-Augmented Generation (RAG) pipeline.
+- Integrated Google Gemini for AI-powered research responses and embeddings.
+- Developed document-grounded prompt construction and response generation.
+- Implemented source attribution and page-level citation functionality.
+- Developed backend API services using FastAPI.
+- Built the frontend using React and Vite.
+- Integrated Supabase for authentication, database functionality, and persistent user data.
+- Implemented frontend-backend communication and authenticated API requests.
+- Configured deployment, environment variables, CORS, and production API connectivity.
+- Deployed the frontend using Cloudflare Pages and the backend using Render.
 
 ### Technologies Used
 
-Python | FastAPI | React | JavaScript | Vite | Google Gemini | ChromaDB | PyMuPDF | SQLAlchemy | Pydantic | Git | GitHub | Render
+Python | FastAPI | React | JavaScript | Vite | Google Gemini | Supabase | SQL | PyMuPDF | Pydantic | Git | GitHub | Cloudflare Pages | Render
+
+### Deployment
+
+- **Frontend:** Cloudflare Pages
+- **Backend:** Render
+- **Authentication and Database:** Supabase
 
 ### Project Status
 
-The backend has been deployed on Render. Frontend integration, persistent cloud storage, multi-user data isolation, and additional production-readiness improvements remain ongoing development areas.
+ResearchMate AI is deployed and publicly accessible. Core functionality, including authentication, PDF uploads, document-grounded question answering, source and page-level citations, persistent research history, and separate user workspaces, has been implemented and tested.
+
+The project remains under continuous improvement, with further security validation, reliability testing, and production-readiness enhancements identified as ongoing areas of development.
+
 
 ---
 
